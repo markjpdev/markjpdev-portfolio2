@@ -12,8 +12,8 @@
         <div class="logo">Mark</div>
         <div>
             <ul class="nav-links">
-                <li><a href="#About">About</a></li>
-                <li><a href="#Experience">Experience</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -28,8 +28,8 @@
                 <span></span>
             </div>
             <div class="menu-links">
-                <li><a href="#About" onclick="toggleMenu()">About</a></li>
-                <li><a href="#Experience" onclick="toggleMenu()">Experience</a></li>
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
                 <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
                 <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
             </div>
@@ -42,7 +42,7 @@
         <div class="section__text">
             <p class="section__text__p1">Hello, I'm</p>
             <h1 class="title">Mark</h1>
-            <p class="section__text__p">Software Engineer</p>
+            <p class="section__text__p2">Software Engineer</p>
             <div class="btn-container">
                 <button class="btn btn-color-2" onclick="window.open('./assets/Mark_Jayson_Punsalan_Resume.pdf')">Download CV</button>
                 <button class="btn btn-color-1" onclick="location.href='./#contact'">Contact Info</button>
@@ -57,23 +57,147 @@
             </div>
         </div>
     </section>
-    <section id="About">
-        <p class=""section__text__p1>Get to know more</p>
+    <section id="about">
+        <p class="section__text__p1">Get to know more</p>
         <h1 class="title">About Me</h1>
         <div class="section-container">
-            <div class="seection__pic-container">
+            <div class="section__pic-container">
                 <img src="./assets/profile-pic.jpeg" alt="Mark profile picture" class="about-pic" />
             </div>
             <div class="about-details-container">
                 <div class="about-containers">
                     <div class="details-container">
-                        <img src="./assets/experience.png" alt="experience icon">
+                        <img src="./assets/experience.png" alt="experience icon" class="icon" />
+                        <h3>Experience</h3>
+                        <p>10+ years Application Support <br /> Shifting to FullStack Engineer Role</p>
+                    </div>
+                    <div class="details-container">
+                        <img src="./assets/experience.png" alt="experience icon" class="icon" />
+                        <h3>Education</h3>
+                        <p>Bachelor of Science in Information and Technology</p>
+                    </div>
+                </div>
+                <div class="text-container">
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./experience'" />
+    </section>
+    <section id="experience">
+        <p class="section__text__p1">My Experience</p>
+        <h1 class="title">Experience</h1>
+        <div class="exprience-details-container">
+            <div class="about-containers">
+                <div class="details-container">
+                    <h2 clas="experience-sub-title">Application Support</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                            <div>
+                                <h3>PLACEHOLDER</h3>
+                                <p>EXPERIENCE PLACEHOLDER</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                            <div>
+                                <h3>PLACEHOLDER 2</h3>
+                                <p>EXPERIENCE PLACEHOLDER 2</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                            <div>
+                                <h3>PLACEHOLDER 3</h3>
+                                <p>EXPERIENCE PLACEHOLDER 3</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                            <div>
+                                <h3>PLACEHOLDER 4</h3>
+                                <p>EXPERIENCE PLACEHOLDER 4</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                            <div>
+                                <h3>PLACEHOLDER< 5</h3>
+                                <p>EXPERIENCE PLACEHOLDER 5</p>
+                            </div>
+                        </article>
                     </div>
                 </div>
             </div>
         </div>
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'" />   
     </section>
-
+    <section id="projects">
+        <p class="section__text-p1">Check my projects</p>
+        <h1 class="title">Projects</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+                <div class="details-container color-container">
+                    <div class="article-container">
+                        <img src="./assets/project-1.png" alt="Project 1 placeholder" class="project-img" />
+                    </div>
+                    <h2 class="experience-sub-title project-title">Project A</h2>
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/markjpdev'">Github</button>
+                    </div>
+                </div>
+                <div class="details-container color-container">
+                    <div class="article-container">
+                        <img src="./assets/project-2.png" alt="Project 2 placeholder" class="project-img" />
+                    </div>
+                    <h2 class="experience-sub-title project-title">Project B</h2>
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/markjpdev'">Github</button>
+                    </div>
+                </div>
+                <div class="details-container color-container">
+                    <div class="article-container">
+                        <img src="./assets/project-3.png" alt="Project 3 placeholder" class="project-img" />
+                    </div>
+                    <h2 class="experience-sub-title project-title">Project C</h2>
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/markjpdev'">Github</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#contact'" />
+    </section>
+    <section id="contact">
+        <p class="section__text-p1">Get in Touch</p>
+        <h1 class="title">Contact Me</h1>
+        <div class="contact-info-upper-container">
+            <div class="contact-info-container">
+                <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon" />
+                <p><a href="mailto:jaysonpunsalan@gmail.com">jaysonpunsalan@gmail.com</a></p>
+            </div>
+            <div class="contact-info-container">
+                <img src="./assets/linkedin.png" alt="linkedIn icon" class="icon contact-icon" />
+                <p><a href="https://www.linkedin.com/in/jaysonpunsalan/">LinkedIn</a></p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <nav>
+            <div class="nav-links-container">
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <p>Copyright &#169; 2026 Mark Jayson Punsalan. All Rights Reserved.</p>
+    </footer>
     <script src="script.js"></script>
  </body>
  </html>

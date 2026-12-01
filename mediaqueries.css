@@ -9,11 +9,19 @@
         width: 275px;
         height: 275px;
     }
+    .about-pic {
+        width: 250px;
+        height: 250px;
+    }
 }
 
 @media screen and (max-width: 600px) {
     .section__pic-container {
         width: 46vw;
         height: 46vw;
+    }
+    .about-pic {
+        width: 30vw;
+        height: 30vw;
     }
 }
