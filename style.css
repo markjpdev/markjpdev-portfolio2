@@ -320,8 +320,10 @@ section {
 .about-pic {
     border-radius: 2rem;
     overflow: hidden;
-    width: 400px;
-    height: 400px;
+    right: -5rem;
+    bottom: 2.5rem;
+    width: 500px;
+    height: 500px;
 }
 
 .arrow {
